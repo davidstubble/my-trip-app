@@ -53,7 +53,7 @@ export default function App() {
   const [scrubIndex, setScrubIndex] = useState(null);
 
   // Replace with your actual API key!
-  const GOOGLE_MAPS_API_KEY = "AIzaSyDL1PN8ia010YIewY8nUp21XVjRkxf2SiI";
+  const GOOGLE_MAPS_API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
 
   // Initialize map and autocomplete inputs
   useEffect(() => {
